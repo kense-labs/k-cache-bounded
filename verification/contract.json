@@ -1,0 +1,8 @@
+{
+  "scope": "整数键值的加权 LRU，命中和更新移动到末尾，最多 128 项。",
+  "domain": "容量 1 到 8 与新权重 0 到 9，拒绝不驱逐。",
+  "mutant": [
+    "    if weight <= 0 || weight > c.cap { return false; }",
+    "    if weight <= 0 || weight >= c.cap { return false; }"
+  ]
+}
